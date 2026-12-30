@@ -108,3 +108,11 @@ Release tags and GitHub releases are generated from Conventional Commits with [s
 ## License
 
 The component and demo source are MIT-licensed; see [LICENSE](LICENSE). The included standalone diagram embeds Archify and third-party viewer code. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [ARCHIFY-LICENSE](ARCHIFY-LICENSE).
+
+## Architecture
+
+```mermaid
+flowchart LR
+  S[Slidev deck] --> A[archify explorer]
+  A --> D[diagrams + slides]
+```
