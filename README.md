@@ -11,6 +11,12 @@
 
 ![Slidev demo with an Archify diagram and the open interactive explorer](media/archify-explorer-demo.png)
 
+## Demo
+
+[![Demo](media/demo.gif)](media/demo.mp4)
+
+Animated walkthrough: what the repo does and how to get it running. *(Real assets from this repo; no secrets.)*
+
 ## What it does
 
 `ArchifyExplorer.vue` renders the static SVG as a clickable preview. Clicking anywhere on the preview opens a native dialog containing Archify's standalone HTML viewer, so viewers can focus nodes, follow relationships, search, and use the Archify controls without leaving the presentation.
