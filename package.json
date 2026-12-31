@@ -39,7 +39,7 @@
     "@commitlint/config-conventional": "^21.2.3",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/github": "^12.0.10",
-    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@semantic-release/release-notes-generator": "^15.0.1",
     "@slidev/cli": "^53.0.0",
     "@slidev/theme-default": "0.25.0",
     "@slidev/theme-seriph": "0.25.0",
